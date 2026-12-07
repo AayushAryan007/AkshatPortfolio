@@ -11,8 +11,8 @@ import ContentEditor from './ContentEditor'
 function Brand() {
   return (
     <Link to="/admin" className="flex items-center gap-2.5 text-[1.05rem] font-medium tracking-[-0.02em]">
-      <span className="grid h-7 w-7 place-items-center rounded-md bg-blood shadow-[0_0_18px_2px_rgba(224,24,45,0.5)]">
-        <span className="ml-0.5 h-0 w-0 border-y-[5px] border-l-[8px] border-y-transparent border-l-white" />
+      <span className="grid h-7 w-7 place-items-center rounded-md bg-blood shadow-[0_0_18px_2px_rgba(198,244,50,0.5)]">
+        <span className="ml-0.5 h-0 w-0 border-y-[5px] border-l-[8px] border-y-transparent border-l-ink" />
       </span>
       <span className="display text-[1.3rem] tracking-wide">Akshat <span className="text-blood">Admin</span></span>
     </Link>
@@ -37,7 +37,7 @@ function AuthCard({ title, description, children }) {
 
 function Alert({ children, tone = 'error' }) {
   return (
-    <p role="alert" className={`rounded-xl border px-3.5 py-2.5 text-[0.85rem] ${tone === 'error' ? 'border-blood/40 bg-blood/10 text-ember' : 'border-bone/15 bg-bone/[0.05] text-bone/85'}`}>
+    <p role="alert" className={`rounded-xl border px-3.5 py-2.5 text-[0.85rem] ${tone === 'error' ? 'border-danger/40 bg-danger/10 text-danger' : 'border-bone/15 bg-bone/[0.05] text-bone/85'}`}>
       {children}
     </p>
   )

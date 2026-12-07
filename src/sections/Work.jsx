@@ -41,7 +41,7 @@ export default function Work() {
           <button
             key={c}
             onClick={() => setCat(c)}
-            className={`label rounded-full border px-4 py-2 text-[10px] transition-colors duration-300 ${cat === c ? 'border-blood bg-blood text-white' : 'border-line text-white/60 hover:border-white/40 hover:text-white'}`}
+            className={`label rounded-full border px-4 py-2 text-[10px] transition-colors duration-300 ${cat === c ? 'border-blood bg-blood text-ink' : 'border-line text-white/60 hover:border-white/40 hover:text-white'}`}
           >
             {c}
           </button>

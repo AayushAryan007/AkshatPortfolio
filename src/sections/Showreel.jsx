@@ -50,7 +50,7 @@ export default function Showreel() {
         <div className="absolute inset-0 flex flex-col items-center justify-center">
           <div className="display flex items-center gap-[3vw] text-[16vw] leading-none md:text-[13vw]">
             <span className="sr-title-l">SHOW</span>
-            <span className="relative flex h-[12vw] w-[12vw] max-h-40 max-w-40 min-h-16 min-w-16 items-center justify-center rounded-full bg-blood transition-transform duration-500 group-hover:scale-110">
+            <span className="relative flex h-[12vw] w-[12vw] max-h-40 max-w-40 min-h-16 min-w-16 items-center justify-center rounded-full bg-blood text-ink transition-transform duration-500 group-hover:scale-110">
               <span className="absolute inset-0 animate-ping rounded-full bg-blood/40" />
               <Play className="relative ml-[6%] h-1/3 w-1/3" />
             </span>

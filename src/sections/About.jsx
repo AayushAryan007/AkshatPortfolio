@@ -22,7 +22,7 @@ export default function About() {
       gsap.utils.toArray('.ab-step').forEach((el) => {
         gsap.from(el, { opacity: 0.15, duration: 0.6, scrollTrigger: { trigger: el, start: 'top 70%', toggleActions: 'play none none reverse' } })
         gsap.fromTo(el.querySelector('.ab-node'), { borderColor: 'rgba(255,255,255,0.15)', color: 'rgba(255,255,255,0.5)' },
-          { borderColor: '#e0182d', color: '#ffffff', duration: 0.5, scrollTrigger: { trigger: el, start: 'top 70%', toggleActions: 'play none none reverse' } })
+          { borderColor: '#C6F432', color: '#ffffff', duration: 0.5, scrollTrigger: { trigger: el, start: 'top 70%', toggleActions: 'play none none reverse' } })
       })
 
       gsap.from('.ab-quote-word', { yPercent: 100, opacity: 0, stagger: 0.04, duration: 1, ease: 'expo.out', scrollTrigger: st('.ab-quote') })
@@ -70,7 +70,7 @@ export default function About() {
 
           <div className="ab-steps relative mt-10">
             <span className="absolute bottom-6 left-[62px] top-6 w-px bg-white/10" />
-            <span className="ab-line absolute bottom-6 left-[62px] top-6 w-px origin-top bg-blood shadow-[0_0_8px_rgba(224,24,45,0.8)]" />
+            <span className="ab-line absolute bottom-6 left-[62px] top-6 w-px origin-top bg-blood shadow-[0_0_8px_rgba(198,244,50,0.8)]" />
             <ol className="space-y-7">
               {process.map((p, i) => {
                 const Icon = ICONS[i % ICONS.length]
@@ -94,7 +94,7 @@ export default function About() {
         {/* Quote */}
         <div className="ab-col ab-quote relative flex min-h-[520px] flex-col justify-between overflow-hidden bg-wine px-8 py-16 md:px-10 md:py-20">
           <div className="pointer-events-none absolute inset-0"
-            style={{ background: 'radial-gradient(90% 70% at 20% 0%, rgba(224,24,45,0.55), transparent 60%), radial-gradient(80% 60% at 100% 100%, rgba(0,0,0,0.6), transparent 70%)' }} />
+            style={{ background: 'radial-gradient(90% 70% at 20% 0%, rgba(198,244,50,0.16), transparent 60%), radial-gradient(80% 60% at 100% 100%, rgba(0,0,0,0.6), transparent 70%)' }} />
           <div className="pointer-events-none absolute inset-0 opacity-30 mix-blend-overlay"
             style={{ background: 'repeating-linear-gradient(115deg, rgba(255,255,255,0.08) 0 1px, transparent 1px 14px)' }} />
 

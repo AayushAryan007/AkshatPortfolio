@@ -26,7 +26,7 @@ export function Button({ variant = 'primary', size = 'md', className = '', ...pr
   const v = {
     primary: 'btn-primary',
     ghost: 'glass text-bone/85 hover:text-bone hover:border-ember/50',
-    danger: 'border border-blood/40 bg-blood/10 text-ember hover:bg-blood/20',
+    danger: 'border border-danger/40 bg-danger/10 text-danger hover:bg-danger/20',
     plain: 'text-bone/70 hover:text-bone',
   }[variant]
   const s = size === 'sm' ? 'min-h-[34px] px-3 text-[0.8rem]' : 'min-h-[42px] px-5 text-[0.9rem]'
@@ -64,9 +64,9 @@ export function Toggle({ checked, onChange, label, disabled }) {
       aria-label={label}
       disabled={disabled}
       onClick={() => onChange(!checked)}
-      className={`relative h-6 w-11 shrink-0 rounded-full transition-colors disabled:opacity-50 ${checked ? 'bg-blood shadow-[0_0_14px_rgba(230,57,43,0.55)]' : 'bg-bone/15'}`}
+      className={`relative h-6 w-11 shrink-0 rounded-full transition-colors disabled:opacity-50 ${checked ? 'bg-blood shadow-[0_0_14px_rgba(198,244,50,0.45)]' : 'bg-bone/15'}`}
     >
-      <span className={`absolute left-0 top-0.5 h-5 w-5 rounded-full bg-bone transition-transform ${checked ? 'translate-x-[22px]' : 'translate-x-0.5'}`} />
+      <span className={`absolute left-0 top-0.5 h-5 w-5 rounded-full transition-transform ${checked ? 'translate-x-[22px] bg-ink' : 'translate-x-0.5 bg-bone'}`} />
     </button>
   )
 }
@@ -90,7 +90,7 @@ export function ToastProvider({ children }) {
       {children}
       <div className="pointer-events-none fixed bottom-4 right-4 z-[90] flex flex-col gap-2" role="status" aria-live="polite">
         {toasts.map((t) => (
-          <div key={t.id} className={`glass rounded-xl px-4 py-3 text-[0.9rem] ${t.tone === 'error' ? 'border-blood/60 text-ember' : 'text-bone'}`}>{t.message}</div>
+          <div key={t.id} className={`glass rounded-xl px-4 py-3 text-[0.9rem] ${t.tone === 'error' ? 'border-danger/60 text-danger' : 'text-bone'}`}>{t.message}</div>
         ))}
       </div>
     </ToastContext.Provider>

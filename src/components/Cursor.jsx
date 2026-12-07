@@ -49,8 +49,8 @@ export default function Cursor() {
       gsap.to(r, {
         width: kind ? 92 : hover ? 56 : 34,
         height: kind ? 92 : hover ? 56 : 34,
-        backgroundColor: kind ? 'rgba(224,24,45,0.92)' : 'rgba(224,24,45,0)',
-        borderColor: kind ? 'rgba(224,24,45,0)' : hover ? 'rgba(224,24,45,1)' : 'rgba(255,255,255,0.5)',
+        backgroundColor: kind ? 'rgba(198,244,50,0.92)' : 'rgba(198,244,50,0)',
+        borderColor: kind ? 'rgba(198,244,50,0)' : hover ? 'rgba(198,244,50,1)' : 'rgba(255,255,255,0.5)',
         duration: 0.25,
         ease: 'power3.out',
         overwrite: true,
@@ -78,7 +78,7 @@ export default function Cursor() {
         style={{ opacity: 0, willChange: 'transform' }}
         className="pointer-events-none fixed left-0 top-0 z-[100] flex h-[34px] w-[34px] items-center justify-center rounded-full border border-white/50"
       >
-        <span className="mono text-[10px] font-medium tracking-[0.2em] text-white uppercase">{label}</span>
+        <span className="mono text-[10px] font-bold tracking-[0.2em] text-ink uppercase">{label}</span>
       </div>
       <div
         ref={dot}

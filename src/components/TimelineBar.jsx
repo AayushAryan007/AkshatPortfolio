@@ -80,7 +80,7 @@ export default function TimelineBar({ ready }) {
             </button>
           ))}
           {/* playhead */}
-          <div ref={head} className="pointer-events-none absolute -top-1 bottom-0 w-px bg-blood shadow-[0_0_10px_2px_rgba(224,24,45,0.7)]" style={{ left: 0, willChange: 'transform' }}>
+          <div ref={head} className="pointer-events-none absolute -top-1 bottom-0 w-px bg-blood shadow-[0_0_10px_2px_rgba(198,244,50,0.7)]" style={{ left: 0, willChange: 'transform' }}>
             <span className="absolute -left-[4px] -top-1 h-0 w-0 border-x-[4.5px] border-t-[6px] border-x-transparent border-t-blood" />
           </div>
         </div>

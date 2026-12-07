@@ -75,7 +75,7 @@ export default function VideoCard({ item, index, vertical = false, size = 'md', 
           </span>
 
           <div className="absolute inset-0 flex items-center justify-center">
-            <span className="flex h-14 w-14 scale-75 items-center justify-center rounded-full border border-white/30 bg-black/30 text-white opacity-0 backdrop-blur-md transition-all duration-500 group-hover:scale-100 group-hover:border-blood group-hover:bg-blood group-hover:opacity-100 sm:h-16 sm:w-16">
+            <span className="flex h-14 w-14 scale-75 items-center justify-center rounded-full border border-white/30 bg-black/30 text-white opacity-0 backdrop-blur-md transition-all duration-500 group-hover:scale-100 group-hover:border-blood group-hover:bg-blood group-hover:text-ink group-hover:opacity-100 sm:h-16 sm:w-16">
               <Play className="ml-0.5 h-5 w-5" />
             </span>
           </div>

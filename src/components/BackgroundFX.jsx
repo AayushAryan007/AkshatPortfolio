@@ -81,7 +81,7 @@ export default function BackgroundFX() {
           const dx = a.x - b.x, dy = a.y - b.y
           const d2 = dx * dx + dy * dy
           if (d2 < link2) {
-            ctx.strokeStyle = `rgba(224,24,45,${(1 - Math.sqrt(d2) / linkDist) * 0.25})`
+            ctx.strokeStyle = `rgba(198,244,50,${(1 - Math.sqrt(d2) / linkDist) * 0.25})`
             ctx.beginPath()
             ctx.moveTo(a.x, a.y)
             ctx.lineTo(b.x, b.y)
@@ -89,7 +89,7 @@ export default function BackgroundFX() {
           }
         }
       }
-      ctx.fillStyle = 'rgba(255,90,100,0.6)'
+      ctx.fillStyle = 'rgba(214,255,120,0.6)'
       for (const a of pts) {
         ctx.fillRect(a.x - a.r / 2, a.y - a.r / 2, a.r, a.r)
       }
@@ -104,9 +104,9 @@ export default function BackgroundFX() {
         const s = streaks[i]
         s.x += s.speed * dt
         const g = ctx.createLinearGradient(s.x, 0, s.x + s.len, 0)
-        g.addColorStop(0, 'rgba(224,24,45,0)')
-        g.addColorStop(0.5, 'rgba(255,80,90,0.4)')
-        g.addColorStop(1, 'rgba(224,24,45,0)')
+        g.addColorStop(0, 'rgba(198,244,50,0)')
+        g.addColorStop(0.5, 'rgba(214,255,120,0.4)')
+        g.addColorStop(1, 'rgba(198,244,50,0)')
         ctx.fillStyle = g
         ctx.fillRect(s.x, s.y, s.len, 1)
         ctx.globalAlpha = 0.3
@@ -156,13 +156,13 @@ export default function BackgroundFX() {
       <div className="bgfx-blob bgfx-c" />
       {/* lens rings */}
       <svg className="bgfx-ring right-[-8vmin] top-[8vh] h-[62vmin] w-[62vmin]" viewBox="0 0 200 200">
-        <circle cx="100" cy="100" r="96" fill="none" stroke="rgba(224,24,45,0.16)" strokeWidth="0.6" strokeDasharray="1 5" />
-        <circle cx="100" cy="100" r="78" fill="none" stroke="rgba(224,24,45,0.12)" strokeWidth="0.5" strokeDasharray="22 8 2 8" className="bgfx-rev" />
-        <circle cx="100" cy="100" r="62" fill="none" stroke="rgba(224,24,45,0.1)" strokeWidth="0.5" strokeDasharray="1 3" />
+        <circle cx="100" cy="100" r="96" fill="none" stroke="rgba(198,244,50,0.16)" strokeWidth="0.6" strokeDasharray="1 5" />
+        <circle cx="100" cy="100" r="78" fill="none" stroke="rgba(198,244,50,0.12)" strokeWidth="0.5" strokeDasharray="22 8 2 8" className="bgfx-rev" />
+        <circle cx="100" cy="100" r="62" fill="none" stroke="rgba(198,244,50,0.1)" strokeWidth="0.5" strokeDasharray="1 3" />
       </svg>
       <svg className="bgfx-ring bgfx-slow bottom-[-10vmin] left-[-10vmin] h-[44vmin] w-[44vmin]" viewBox="0 0 200 200">
-        <circle cx="100" cy="100" r="96" fill="none" stroke="rgba(224,24,45,0.13)" strokeWidth="0.6" strokeDasharray="2 7" />
-        <circle cx="100" cy="100" r="70" fill="none" stroke="rgba(224,24,45,0.1)" strokeWidth="0.5" strokeDasharray="16 12" />
+        <circle cx="100" cy="100" r="96" fill="none" stroke="rgba(198,244,50,0.13)" strokeWidth="0.6" strokeDasharray="2 7" />
+        <circle cx="100" cy="100" r="70" fill="none" stroke="rgba(198,244,50,0.1)" strokeWidth="0.5" strokeDasharray="16 12" />
       </svg>
       <canvas ref={ref} className="absolute inset-0 h-full w-full" />
     </div>

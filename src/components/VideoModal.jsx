@@ -91,11 +91,11 @@ function Modal({ item, onClose }) {
         </div>
         <div className="flex shrink-0 gap-2">
           {canFullscreen && info && (
-            <button onClick={(e) => { e.stopPropagation(); fullscreen() }} className="flex h-12 w-12 items-center justify-center rounded-full border border-white/20 transition-colors hover:border-blood hover:bg-blood" aria-label="Full screen">
+            <button onClick={(e) => { e.stopPropagation(); fullscreen() }} className="flex h-12 w-12 items-center justify-center rounded-full border border-white/20 transition-colors hover:border-blood hover:bg-blood hover:text-ink" aria-label="Full screen">
               <FullscreenIcon />
             </button>
           )}
-          <button onClick={close} className="flex h-12 w-12 items-center justify-center rounded-full border border-white/20 transition-colors hover:border-blood hover:bg-blood" aria-label="Close video">
+          <button onClick={close} className="flex h-12 w-12 items-center justify-center rounded-full border border-white/20 transition-colors hover:border-blood hover:bg-blood hover:text-ink" aria-label="Close video">
             <Close />
           </button>
         </div>

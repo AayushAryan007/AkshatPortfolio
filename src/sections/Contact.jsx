@@ -38,7 +38,7 @@ export default function Contact() {
 
   return (
     <section ref={root} id="contact" className="relative overflow-hidden pt-20 md:pt-28">
-      <div className="pointer-events-none absolute -left-40 bottom-0 h-[70vh] w-[70vh] rounded-full bg-[radial-gradient(closest-side,rgba(224,24,45,0.15),transparent)]" />
+      <div className="pointer-events-none absolute -left-40 bottom-0 h-[70vh] w-[70vh] rounded-full bg-[radial-gradient(closest-side,rgba(198,244,50,0.06),transparent)]" />
 
       <div className="relative mx-auto grid max-w-[1600px] gap-14 px-5 sm:px-8 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
         <div>
@@ -59,10 +59,10 @@ export default function Contact() {
             <Magnetic>
               <a href={`mailto:${contact.email}`} className="group relative flex items-center gap-4 overflow-hidden rounded-full border border-blood py-2 pl-2 pr-7">
                 <span className="absolute inset-0 origin-left scale-x-0 bg-blood transition-transform duration-500 ease-out group-hover:scale-x-100" />
-                <span className="relative flex h-11 w-11 items-center justify-center rounded-full border border-blood text-blood transition-colors group-hover:border-white group-hover:text-white">
+                <span className="relative flex h-11 w-11 items-center justify-center rounded-full border border-blood text-blood transition-colors group-hover:border-ink group-hover:text-ink">
                   <Arrow className="h-5 w-5" />
                 </span>
-                <span className="label relative text-blood transition-colors group-hover:text-white">
+                <span className="label relative text-blood transition-colors group-hover:text-ink">
                   {profile.available ? 'Available for freelance' : 'Get in touch'}
                 </span>
               </a>
@@ -74,7 +74,7 @@ export default function Contact() {
           {rows.map(({ Icon, value, href }) => {
             const Inner = (
               <>
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-blood/70 text-blood transition-colors duration-300 group-hover:bg-blood group-hover:text-white">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-blood/70 text-blood transition-colors duration-300 group-hover:bg-blood group-hover:text-ink">
                   <Icon className="h-5 w-5" />
                 </span>
                 <Scramble text={value} className="flex-1 truncate text-base md:text-xl" />

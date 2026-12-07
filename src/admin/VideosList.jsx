@@ -110,7 +110,7 @@ export default function VideosList() {
             role="tab"
             aria-selected={tab === t.id}
             onClick={() => setParams(t.id === 'vertical' ? { tab: 'vertical' } : {})}
-            className={`rounded-full px-4 py-2 text-[0.85rem] transition-colors ${tab === t.id ? 'bg-blood text-white' : 'glass text-bone/75 hover:text-bone'}`}
+            className={`rounded-full px-4 py-2 text-[0.85rem] transition-colors ${tab === t.id ? 'bg-blood text-ink' : 'glass text-bone/75 hover:text-bone'}`}
           >
             {t.label} <span className="ml-1 opacity-70">{counts[t.id]}</span>
           </button>

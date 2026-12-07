@@ -44,7 +44,7 @@ export default function Preloader({ onDone }) {
           <div className="absolute inset-0 rounded-full border border-white/15" />
           <div className="absolute inset-6 rounded-full border border-white/10" />
           <div className="pl-sweep absolute inset-0 rounded-full origin-center"
-            style={{ background: 'conic-gradient(from 0deg, rgba(224,24,45,0.55), rgba(224,24,45,0) 30%, transparent)' }}
+            style={{ background: 'conic-gradient(from 0deg, rgba(198,244,50,0.55), rgba(198,244,50,0) 30%, transparent)' }}
           />
           <div className="absolute inset-0 flex items-center justify-center">
             <span className="pl-num display text-[7rem] sm:text-[9rem] text-bone">{n}</span>

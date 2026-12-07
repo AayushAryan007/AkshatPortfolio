@@ -119,7 +119,7 @@ export default function Nav({ ready }) {
         style={{ clipPath: 'inset(0 0 100% 0)' }}
       >
         <div className="pointer-events-none absolute inset-0 opacity-60"
-          style={{ background: 'radial-gradient(60% 60% at 85% 100%, rgba(224,24,45,0.35), transparent 70%)' }} />
+          style={{ background: 'radial-gradient(60% 60% at 85% 100%, rgba(198,244,50,0.35), transparent 70%)' }} />
         <nav className="relative mx-auto w-full max-w-[1600px]">
           {nav.map((n, i) => (
             <div key={n.id} className="overflow-hidden border-b border-line">

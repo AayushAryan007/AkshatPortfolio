@@ -140,7 +140,7 @@ export default function VideoForm() {
               <Input id="url" type="url" required value={form.url} onChange={(e) => onUrl(e.target.value)} placeholder="https://www.youtube.com/watch?v=…" autoFocus={isNew} />
             </Field>
             {form.url && (
-              <p className={`text-[0.82rem] ${info ? 'text-bone/75' : 'text-ember'}`}>
+              <p className={`text-[0.82rem] ${info ? 'text-bone/75' : 'text-danger'}`}>
                 {info ? <>✓ Detected <b>{{ youtube: 'YouTube', instagram: 'Instagram', drive: 'Google Drive' }[info.platform]}</b>{info.vertical ? ' (vertical)' : ''}{info.platform === 'drive' ? ' — choose Selected Work or Reels below, and check the file is shared as “Anyone with the link”.' : ''}</> : 'Not a recognised YouTube, Instagram or Google Drive link.'}
               </p>
             )}

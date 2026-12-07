@@ -85,7 +85,7 @@ export default function Hero({ ready }) {
   return (
     <section ref={root} id="home" className="relative min-h-[100svh] overflow-hidden md:h-[100svh] md:min-h-[680px]">
       {/* ambient glow + grid */}
-      <div className="h-glow pointer-events-none absolute left-1/2 top-[35%] h-[90vh] w-[90vh] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(224,24,45,0.25),transparent)]" />
+      <div className="h-glow pointer-events-none absolute left-1/2 top-[35%] h-[90vh] w-[90vh] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(198,244,50,0.08),transparent)]" />
       <div className="pointer-events-none absolute inset-0 opacity-[0.05]"
         style={{ backgroundImage: 'linear-gradient(rgba(255,255,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,1) 1px, transparent 1px)', backgroundSize: '80px 80px', maskImage: 'radial-gradient(70% 70% at 50% 40%, #000, transparent)' }} />
 
@@ -130,7 +130,7 @@ export default function Hero({ ready }) {
               <SplitChars text={profile.firstName} charClass="h-char" />
             </span>
             <span className="glitch block text-outline" data-text={profile.lastName}
-              style={{ WebkitTextStroke: '1.5px rgba(242,239,234,0.85)' }}>
+              style={{ WebkitTextStroke: '1.5px rgba(246,247,242,0.85)' }}>
               <SplitChars text={profile.lastName} charClass="h-char" />
             </span>
           </h1>
@@ -146,7 +146,7 @@ export default function Hero({ ready }) {
                 data-cursor="play"
                 className="group flex items-center gap-4 rounded-full border border-white/15 bg-white/[0.03] py-2 pl-2 pr-6 backdrop-blur-md transition-colors hover:border-blood"
               >
-                <span className="relative flex h-11 w-11 items-center justify-center rounded-full bg-blood">
+                <span className="relative flex h-11 w-11 items-center justify-center rounded-full bg-blood text-ink">
                   <span className="absolute inset-0 animate-ping rounded-full bg-blood/50" />
                   <Play className="relative ml-0.5 h-4 w-4" />
                 </span>
