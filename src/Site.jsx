@@ -43,8 +43,8 @@ export default function Site() {
         <Hero ready={ready} />
         <Marquee />
         <Showreel />
-        <Work />
         <Reels />
+        <Work />
         <About />
         <Contact />
       </main>

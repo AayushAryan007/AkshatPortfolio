@@ -31,7 +31,7 @@ export default function Work() {
   return (
     <section ref={root} id="work" className="mx-auto max-w-[1600px] px-5 py-20 sm:px-8 md:py-28">
       <SectionHead
-        index="01"
+        index="02"
         title="Selected Work"
         right={<span className="mono text-[11px] text-mute">{String(list.length).padStart(2, '0')} / {String(landscape.length).padStart(2, '0')}</span>}
       />

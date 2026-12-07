@@ -53,7 +53,7 @@ export default function Reels() {
 
       <div className="mx-auto flex w-full max-w-[1600px] items-end justify-between gap-6 px-5 sm:px-8">
         <div className="rl-head line-mask">
-          <p className="mono text-[11px] text-blood">[02] SHORT-FORM</p>
+          <p className="mono text-[11px] text-blood">[01] SHORT-FORM</p>
           <h2 className="display mt-2 text-6xl md:text-8xl">
             Reels <span className="text-outline">&</span> Shorts
           </h2>
