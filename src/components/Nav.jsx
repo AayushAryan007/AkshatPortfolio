@@ -36,7 +36,7 @@ export default function Nav({ ready }) {
     const bar = root.current.querySelector('.nav-bar')
     let dir = -1
     const st = ScrollTrigger.create({
-      start: 120,
+      start: () => window.innerHeight * 0.8, // stay visible across the hero
       end: 'max',
       onUpdate: (self) => {
         if (self.direction === dir) return

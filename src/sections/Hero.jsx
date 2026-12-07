@@ -21,6 +21,8 @@ export default function Hero({ ready }) {
       tl.fromTo('.h-photo', { clipPath: 'inset(48% 0% 48% 0%)', scale: 1.25, filter: 'blur(14px) brightness(2)' },
         { clipPath: 'inset(0% 0% 0% 0%)', scale: 1, filter: 'blur(0px) brightness(1)', duration: 1.9 })
         .from('.h-glow', { opacity: 0, duration: 2 }, 0)
+        .from('.h-corner', { scale: 0, opacity: 0, stagger: 0.05, duration: 1 }, 0.3)
+        .from('.h-hud', { opacity: 0, y: 8, stagger: 0.06, duration: 0.8 }, 0.6)
         .from('.h-hello', { opacity: 0, x: -30, duration: 1.2 }, 0.55)
         .from('.h-char', { yPercent: 115, stagger: 0.04, duration: 1.2 }, 0.6)
         .from('.h-fade', { opacity: 0, y: 24, stagger: 0.08, duration: 1 }, 0.95)
@@ -85,6 +87,9 @@ export default function Hero({ ready }) {
       {/* soft light behind the subject */}
       <div className="h-glow pointer-events-none absolute left-1/2 top-[34%] h-[80vh] w-[80vh] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(198,244,50,0.06),transparent)]" />
 
+      <div className="pointer-events-none absolute inset-0 opacity-[0.05]"
+        style={{ backgroundImage: 'linear-gradient(rgba(255,255,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,1) 1px, transparent 1px)', backgroundSize: '80px 80px', maskImage: 'radial-gradient(70% 70% at 50% 40%, #000, transparent)' }} />
+
       {/* photo: its black is matched to the page colour, edges fade out softly */}
       <div className="h-photo-wrap absolute inset-x-0 top-0 h-[76svh] md:inset-x-auto md:left-1/2 md:h-full md:-translate-x-1/2 md:aspect-[821/1100]">
         <div className="h-photo-inner absolute inset-0">
@@ -100,6 +105,20 @@ export default function Hero({ ready }) {
             }}
           />
         </div>
+      </div>
+
+      {/* viewfinder HUD */}
+      <div className="pointer-events-none absolute inset-x-4 bottom-12 top-20 hidden sm:inset-x-8 md:top-24 md:block">
+        <span className="h-corner absolute left-0 top-0 h-8 w-8 border-l border-t border-white/40" />
+        <span className="h-corner absolute right-0 top-0 h-8 w-8 border-r border-t border-white/40" />
+        <span className="h-corner absolute bottom-0 left-0 h-8 w-8 border-b border-l border-white/40" />
+        <span className="h-corner absolute bottom-0 right-0 h-8 w-8 border-b border-r border-white/40" />
+        <span className="h-hud mono absolute left-1/2 top-3 -translate-x-1/2 text-[10px] tracking-[0.25em] text-white/50">4K · 24 FPS · LOG</span>
+        <span className="h-hud mono absolute bottom-3 left-1/2 -translate-x-1/2 text-[10px] tracking-[0.25em] text-white/40">ISO 800 · ƒ/1.8 · 1/50</span>
+        <span className="h-hud absolute left-1/2 top-[42%] -translate-x-1/2">
+          <span className="block h-4 w-px bg-white/25" />
+          <span className="absolute left-1/2 top-1/2 h-px w-4 -translate-x-1/2 bg-white/25" />
+        </span>
       </div>
 
       {/* content */}
