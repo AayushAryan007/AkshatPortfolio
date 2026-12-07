@@ -89,13 +89,19 @@ export default function Hero({ ready }) {
       <div className="pointer-events-none absolute inset-0 opacity-[0.05]"
         style={{ backgroundImage: 'linear-gradient(rgba(255,255,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,1) 1px, transparent 1px)', backgroundSize: '80px 80px', maskImage: 'radial-gradient(70% 70% at 50% 40%, #000, transparent)' }} />
 
+      {/* giant PORTFOLIO lettering behind the photo (photo uses "lighten" so the black backdrop lets it through) */}
+      <div aria-hidden="true" className="h-word pointer-events-none absolute inset-x-0 top-[3%] flex select-none flex-col items-center md:top-[2%]">
+        <span className="display whitespace-nowrap text-[26vw] leading-[0.82] text-[#2b2d28] md:text-[19vw]">PORTFOLIO</span>
+        <span className="display whitespace-nowrap text-[26vw] leading-[0.82] text-transparent [-webkit-text-stroke:1px_rgba(246,247,242,0.08)] md:text-[19vw]">PORTFOLIO</span>
+      </div>
+
       {/* photo */}
-      <div className="h-photo-wrap absolute inset-x-0 top-0 h-[76svh] md:inset-x-auto md:left-1/2 md:h-full md:-translate-x-1/2 md:aspect-[896/1130]">
+      <div className="h-photo-wrap absolute inset-x-0 top-0 h-[76svh] mix-blend-lighten md:inset-x-auto md:left-1/2 md:h-full md:-translate-x-1/2 md:aspect-[821/1100]">
         <div className="h-photo-inner absolute inset-0">
           <img
             src={profile.photo}
             alt={`${profile.firstName} portrait`}
-            className="h-photo h-full w-full object-cover object-[50%_18%]"
+            className="h-photo h-full w-full object-cover object-[50%_22%]"
             style={{
               WebkitMaskImage: 'linear-gradient(to bottom, #000 62%, transparent 98%), linear-gradient(to right, transparent, #000 12%, #000 88%, transparent)',
               WebkitMaskComposite: 'source-in',
