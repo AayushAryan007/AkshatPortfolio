@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import * as defaults from '../data/content'
-import { clearContentCache, fetchContentRows } from '../lib/content'
+import { clearContentCache, fetchContentRows, normalizeStored } from '../lib/content'
 import { mediaUrl, supabase } from '../lib/supabase'
 import { processImage } from '../lib/image-process'
 import { blankItem, cleanSection, sections } from './content-schema'
@@ -141,7 +141,7 @@ export default function ContentEditor() {
   const base = useMemo(() => {
     if (!rows) return null
     const def = defaults[section.name]
-    const val = rows[activeKey]?.value
+    const val = normalizeStored(activeKey, rows[activeKey]?.value)
     if (val == null) return clone(def)
     if (Array.isArray(def) || typeof def !== 'object') return clone(val)
     return { ...clone(def), ...clone(val) }

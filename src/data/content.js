@@ -13,7 +13,8 @@ export const profile = {
   badge: 'Turning raw footage into powerful visual stories.',
   location: 'Noida, India · Available worldwide',
   available: true,
-  photo: '/assets/img/akshat-hero.jpg',
+  // Bump the file name when the photo changes, so browsers can't show a cached copy.
+  photo: '/img/akshat-hero-v4.jpg',
   signature: 'Akshat',
 }
 

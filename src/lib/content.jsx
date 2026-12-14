@@ -20,8 +20,20 @@ export const CONTENT_KEYS = {
 const CACHE_KEY = 'ak-content-v1'
 
 /** Stored values over defaults: objects merge field by field, non-empty arrays and strings replace. */
+// Built-in photo paths from earlier versions. A profile saved from the admin while
+// one of these was the default still stores it; treat it as "use the current default".
+const LEGACY_PHOTOS = /^\/assets\/img\/akshat-hero/
+
+export function normalizeStored(key, value) {
+  if (key === 'profile' && value && LEGACY_PHOTOS.test(value.photo ?? '')) {
+    const { photo: _old, ...rest } = value
+    return rest
+  }
+  return value
+}
+
 export function mergeContent(rows) {
-  const stored = Object.fromEntries((rows ?? []).map((r) => [r.key, r.value]))
+  const stored = Object.fromEntries((rows ?? []).map((r) => [r.key, normalizeStored(r.key, r.value)]))
   const out = { ...defaults }
   for (const [key, name] of Object.entries(CONTENT_KEYS)) {
     const def = defaults[name]
